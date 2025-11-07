@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.85);
+    box-shadow: 0 0 20px #0ff, 0 0 40px aqua;
+    width: 90%;
+    max-width: 400px;
+}
+
+.neon-text {
+    font-size: 3rem;
+    color: black;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+    margin-bottom: 30px;
+}
+
+#timer {
+    font-size: 4rem;
+    color: black;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+    margin: 20px 0;
+}
+
+.buttons button {
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    margin: 10px;
+    color: #fff;
+    background: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+    transition: transform 0.2s;
+}
+
+.buttons button:hover {
+    transform: scale(1.05);
+}
+
+@keyframes glow {
+    0%,100% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+    50% { text-shadow: 0 0 15px #0ff, 0 0 30px #0ff, 0 0 45px #0ff; }
+}
+
+#timer.glow {
+    animation: glow 0.5s ease-in-out;
+}
+
+@media (max-width: 480px) {
+    .neon-text {
+        font-size: 2rem;
+    }
+    #timer {
+        font-size: 2.5rem;
+    }
+    .buttons button {
+        font-size: 1rem;
+        padding: 12px 20px;
+    }
+}
